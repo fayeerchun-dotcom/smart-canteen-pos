@@ -1,0 +1,7 @@
+[
+  {"productId":"P0001","stallId":1,"name":"宫保鸡丁","pricingMode":"PORTION","unitPrice":8.00},
+  {"productId":"P0002","stallId":1,"name":"清炒时蔬","pricingMode":"PORTION","unitPrice":4.00},
+  {"productId":"P0003","stallId":1,"name":"红烧排骨","pricingMode":"WEIGHT","unitPrice":6.00},
+  {"productId":"P0101","stallId":2,"name":"牛肉面","pricingMode":"PORTION","unitPrice":12.00},
+  {"productId":"P0201","stallId":3,"name":"青椒肉丝","pricingMode":"PORTION","unitPrice":7.00}
+]
